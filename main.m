@@ -237,7 +237,7 @@ static CGEventRef media(CGEventTapProxy proxy,CGEventType type,CGEventRef e,void
  login=[self item:@"Launch at Login" action:@selector(startup)];
  [self item:@"Detect Display Again" action:@selector(scan)];
  [status.menu addItem:NSMenuItem.separatorItem];
- [self item:@"Quit Feny" action:@selector(quit)];
+ [self item:@"Quit MonitorGlow" action:@selector(quit)];
  [NSNotificationCenter.defaultCenter addObserver:self selector:@selector(changed:) name:NSApplicationDidChangeScreenParametersNotification object:nil];
  [NSWorkspace.sharedWorkspace.notificationCenter addObserver:self selector:@selector(changed:) name:NSWorkspaceScreensDidWakeNotification object:nil];
  [self enableKeys];[self scan];

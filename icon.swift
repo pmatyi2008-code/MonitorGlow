@@ -14,7 +14,7 @@ for n in [16,32,128,256,512] {
  let p=NSBezierPath(); p.move(to:NSPoint(x:512+231*cos(a),y:512+231*sin(a)));p.line(to:NSPoint(x:512+326*cos(a),y:512+326*sin(a)));p.lineCapStyle = .round;p.lineWidth=50;NSColor.white.setStroke();p.stroke()
  }
  img.unlockFocus()
- let name="build/Feny.iconset/icon_\(n)x\(n)"+(s==2 ? "@2x":"")+".png"
+ let name="build/MonitorGlow.iconset/icon_\(n)x\(n)"+(s==2 ? "@2x":"")+".png"
  try! NSBitmapImageRep(data:img.tiffRepresentation!)!.representation(using:.png,properties:[:])!.write(to:URL(fileURLWithPath:name))
  }
 }
